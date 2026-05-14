@@ -171,7 +171,7 @@ This project is open source and available under the [MIT License](LICENSE).
 ## 👤 Author
 
 Built by **Arvind**
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- GitHub: [@arvindn07](https://github.com/arvindn07)
 - LinkedIn: (https://www.linkedin.com/in/arvind-n-247178330)
 
 
