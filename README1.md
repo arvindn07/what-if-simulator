@@ -2,12 +2,8 @@
 
 An interactive machine learning web application that predicts retail sales and lets you explore real-time "what-if" business scenarios — built with XGBoost, Streamlit, and Docker, deployed on Hugging Face Spaces.
 
----
-
 ## 🌐 Live Demo
-👉 [Try it on Hugging Face Spaces](https://huggingface.co/spaces/YOUR_USERNAME/YOUR_SPACE_NAME)
-
----
+👉 [Try it on Hugging Face Spaces](https://huggingface.co/spaces/Arvindn07/What-If_Sales-Simulator)
 
 ## 📌 Overview
 
@@ -19,7 +15,6 @@ Most ML projects just train a model and stop there. This project goes further �
 
 Change any input — get an instant answer.
 
----
 
 ## 🎯 Features
 
@@ -29,7 +24,6 @@ Change any input — get an instant answer.
 - 🎚️ **Interactive sliders and dropdowns** — for all key business variables
 - 📊 **Model metrics displayed** — MAE and R² shown transparently on the UI
 
----
 
 ## 🗃️ Dataset
 
@@ -46,7 +40,6 @@ Change any input — get an instant answer.
 | Discount | Discount applied (0.0 to 0.8) |
 | Profit | Profit made on the order ($) |
 
----
 
 ## 🧠 How It Works
 
@@ -80,7 +73,6 @@ Streamlit App
   • Renders 2D and 3D What-If charts
 ```
 
----
 
 ## 📊 Model Performance
 
@@ -92,7 +84,6 @@ Streamlit App
 
 The model explains **71.88%** of sales variation with an average prediction error of **$129** — solid performance for real-world retail data where many external factors (seasonality, marketing, competitor pricing) are not captured in the dataset.
 
----
 
 ## 🛠️ Tech Stack
 
@@ -105,7 +96,6 @@ The model explains **71.88%** of sales variation with an average prediction erro
 | Containerization | Docker |
 | Deployment | Hugging Face Spaces |
 
----
 
 ## 📁 Project Structure
 
@@ -121,7 +111,6 @@ The model explains **71.88%** of sales variation with an average prediction erro
 └── metrics.pkl           ← MAE and R² scores
 ```
 
----
 
 ## 🚀 Run Locally
 
@@ -151,7 +140,6 @@ streamlit run app.py
 ```
 Open `http://localhost:8501` in your browser.
 
----
 
 ## 🐳 Run with Docker
 
@@ -160,7 +148,6 @@ docker build -t what-if-simulator .
 docker run -p 8501:8501 what-if-simulator
 ```
 
----
 
 ## 💡 Business Insights This Tool Reveals
 
@@ -170,26 +157,22 @@ docker run -p 8501:8501 what-if-simulator
 - 🗺️ **West and East regions** outperform Central and South on average
 - ⚖️ **Near-zero profit orders** are both low-sales AND low-margin — the worst combination
 
----
 
 ## 🤝 Contributing
 
 Pull requests are welcome! If you'd like to improve the model accuracy, add new features, or enhance the UI, feel free to fork and submit a PR.
 
----
 
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
 
----
 
 ## 👤 Author
 
-Built by **[Your Name]**
+Built by **Arvind**
 - GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/YOUR_PROFILE)
+- LinkedIn: (https://www.linkedin.com/in/arvind-n-247178330)
 
----
 
 ⭐ If you found this project useful, please give it a star on GitHub!
